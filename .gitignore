@@ -1,0 +1,15 @@
+# Excel data and generated reports (may contain real account / customer data)
+# The program and tests need no Excel asset (tests build their files in a temp folder).
+# To track a specific sample on purpose: git add -f <file>
+*.xlsx
+*.xlsm
+*.xls
+~$*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local Claude Code settings
+.claude/settings.local.json
